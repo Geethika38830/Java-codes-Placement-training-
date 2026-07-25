@@ -1,0 +1,14 @@
+import java.util.Scanner;
+class Prg15
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : ");
+int no=sc.nextInt();
+for(int i=no;i>=1;i--)
+{
+System.out.print(i + " ");
+}
+}
+}
